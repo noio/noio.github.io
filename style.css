@@ -34,7 +34,12 @@ img {
 .title .profile-pic {
     width: 20%;
     margin: 4% 5% 3% 4%;
-    height: fit-content;
+    /* Flex items stretch to the row height by default, which squashed the portrait on mobile. */
+    align-self: flex-start;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    flex-shrink: 0;
 }
 
 .title .logo {
@@ -59,6 +64,12 @@ img {
     flex: 0 0 260px;
     box-sizing: border-box;
     /* margin: 10px; */
+}
+
+@media (max-width: 560px) {
+    #games a {
+        flex: 1 1 100%;
+    }
 }
 
 #games img {
