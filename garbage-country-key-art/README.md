@@ -13,8 +13,10 @@ grid preview. Live at `https://noio.nl/garbage-country-key-art/`.
    art/Turquoise/2026-07-25_1600 initial.png
    ```
 
-   Files sort by filename, so a date+time prefix orders them into v01, v02, …
-   Any of png / jpg / jpeg / webp / gif works, at any resolution.
+   Files sort by creation date (filename as tiebreaker) into v01, v02, … —
+   name them anything unique. Any of png / jpg / jpeg / webp / gif works, at
+   any resolution. (Creation dates only exist on the machine the files were
+   made on, so always regenerate the catalog there.)
 
 2. Run `python3 generate-catalog.py` (regenerates `catalog-data.js`).
 3. Commit + push. GitHub Pages picks it up.

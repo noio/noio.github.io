@@ -7,15 +7,20 @@ const CATALOG = {
   "Current - Small Capsule": [
     "art/Current - Small Capsule/Steam - Small Capsule.png"
   ],
+  "Haze - Main Capsule": [
+    "art/Haze - Main Capsule/2026-11-26 1454.png"
+  ],
   "Orange - Main Capsule": [
-    "art/Orange - Main Capsule/Screenshot 2026-07-27 at 18.17.37 (x2).png",
-    "art/Orange - Main Capsule/Screenshot 2026-07-27 at 18.18.29 (x2).png",
-    "art/Orange - Main Capsule/Screenshot 2026-07-27 at 18.20.34 (x2).png"
+    "art/Orange - Main Capsule/2026-07-27 Screenshot 2026-07-27 at 18.17.37 (x2).png",
+    "art/Orange - Main Capsule/2026-07-27 Screenshot 2026-07-27 at 18.18.29 (x2).png",
+    "art/Orange - Main Capsule/2026-07-27 Screenshot 2026-07-27 at 18.20.34 (x2).png",
+    "art/Orange - Main Capsule/2026-07-31 Steam - Main Capsule.png"
   ],
   "Orange - Small Capsule": [
-    "art/Orange - Small Capsule/Screenshot 2026-07-28 at 12.50.26.png",
-    "art/Orange - Small Capsule/Screenshot 2026-07-28 at 12.54.27.png",
-    "art/Orange - Small Capsule/Screenshot 2026-07-29 at 15.50.36.png"
+    "art/Orange - Small Capsule/2026-07-28 Screenshot 2026-07-28 at 12.50.26.png",
+    "art/Orange - Small Capsule/2026-07-28 Screenshot 2026-07-28 at 12.54.27.png",
+    "art/Orange - Small Capsule/2026-07-29 Screenshot 2026-07-29 at 15.50.36.png",
+    "art/Orange - Small Capsule/2026-07-31 Steam - Small Capsule.png"
   ],
   "Orange - Vertical Capsule": [
     "art/Orange - Vertical Capsule/Screenshot 2026-07-31 at 10.19.31.png",

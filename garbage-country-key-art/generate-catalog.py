@@ -2,8 +2,9 @@
 """Enumerate key art branches into catalog-data.js.
 
 Drop images into art/<BranchName>/ — one subfolder per design branch
-(e.g. art/Red/, art/Turquoise/, art/Vertical/). Files are sorted by
-filename, so date+time prefixed names order themselves into v01, v02, ...
+(e.g. "art/Red - Main Capsule/"). Files are sorted by creation date
+(filename as tiebreaker), so they order themselves into v01, v02, ...
+regardless of naming. Names within a folder just need to be unique.
 
 Run this script (no args), then commit. The viewer reads catalog-data.js.
 """
@@ -22,11 +23,14 @@ def main():
     for branch_dir in sorted(ART_DIR.iterdir()):
         if not branch_dir.is_dir() or branch_dir.name.startswith("."):
             continue
-        files = sorted(
+        files = [
             f.name
-            for f in branch_dir.iterdir()
-            if f.is_file() and f.suffix.lower() in IMAGE_EXTS
-        )
+            for f in sorted(
+                (f for f in branch_dir.iterdir()
+                 if f.is_file() and f.suffix.lower() in IMAGE_EXTS),
+                key=lambda f: (f.stat().st_birthtime, f.name),
+            )
+        ]
         if files:
             catalog[branch_dir.name] = [f"art/{branch_dir.name}/{f}" for f in files]
 
