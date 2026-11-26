@@ -9,7 +9,8 @@ const CATALOG = {
   ],
   "Haze - Main Capsule": [
     "art/Haze - Main Capsule/2026-11-26 1454.png",
-    "art/Haze - Main Capsule/2026-11-26 1458.png"
+    "art/Haze - Main Capsule/2026-11-26 1458.png",
+    "art/Haze - Main Capsule/2026-11-26 1500.png"
   ],
   "Orange - Main Capsule": [
     "art/Orange - Main Capsule/2026-07-27 Screenshot 2026-07-27 at 18.17.37 (x2).png",
